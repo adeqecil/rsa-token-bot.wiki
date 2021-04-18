@@ -1,3 +1,3 @@
-![](https://roziqintya.medium.com/rsa-token-telegram-bot-with-python-39633dbbc88)
+![](https://telegra.ph/file/7fea2f263ed5f760ff7e0.jpg)
 
 This bot will help you manage your RSA Securid soft token, one token for all your team members
